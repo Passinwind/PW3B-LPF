@@ -1,7 +1,6 @@
 # PW22B Non-Inverting LPF Board For Onboard Installs
 
+<img width="1833" height="891" alt="PW228 v5_84 Schematic" src="https://github.com/user-attachments/assets/08626bdd-bcc5-4eba-b69d-2178b85311ab" />
 
 
 
-
-<img width="1678" height="894" alt="PWHPF_v2_22" src="https://raw.githubusercontent.com/Passinwind/PW3B-LPF/refs/heads/main/PW228%20v5_84%20Schematic.png" />
